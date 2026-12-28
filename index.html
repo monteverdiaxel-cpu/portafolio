@@ -1,0 +1,1275 @@
+<!doctype html>
+<html lang="es-AR" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Axel Jair Monteverdi | Portfolio Profesional</title>
+  <meta name="description" content="Portfolio profesional de Axel Jair Monteverdi. Villa del Parque, CABA. Más de 14 años en coordinación operativa, gestión administrativa, desarrollo comercial, facturación, flujo de caja, proveedores y comercio exterior." />
+  <meta property="og:title" content="Axel Jair Monteverdi | Portfolio Profesional" />
+  <meta property="og:description" content="Coordinación operativa, gestión administrativa, desarrollo comercial y comercio exterior. Disponible · CABA o híbrido." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0f766e" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html, body {
+      overflow-x: clip;
+    }
+
+    [data-ai-only].is-hidden {
+      display: none !important;
+    }
+
+    @keyframes modalIn {
+      from {
+        opacity: 0;
+        transform: translateY(10px) scale(0.98);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .modal-panel {
+      animation: modalIn 180ms ease-out;
+    }
+
+    .focus-ring:focus-visible {
+      outline: 2px solid #0f766e;
+      outline-offset: 2px;
+    }
+
+    .mode-switch-btn[aria-pressed="true"] {
+      background-color: #0f766e;
+      color: #ffffff;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.14);
+    }
+
+    .mode-switch-btn[aria-pressed="false"] {
+      background-color: transparent;
+      color: #334155;
+    }
+
+    .mode-switch-btn[aria-pressed="false"]:hover {
+      background-color: #e2e8f0;
+      color: #0f172a;
+    }
+
+    #toast {
+      transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), opacity 200ms ease;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-teal-100 selection:text-teal-900">
+
+  <!-- Skip link -->
+  <a href="#inicio" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:rounded-lg focus:bg-teal-700 focus:px-4 focus:py-2.5 focus:text-sm focus:font-semibold focus:text-white focus:shadow-lg">
+    Saltar al contenido principal
+  </a>
+
+  <!-- Sticky compact navigation -->
+  <header class="sticky top-0 z-40 border-b border-slate-200/80 bg-slate-50/90 backdrop-blur-md">
+    <div class="mx-auto flex h-16 max-w-6xl items-center justify-between gap-2 px-4 sm:px-6 lg:px-8">
+      <a href="#inicio" class="focus-ring inline-flex min-h-[44px] items-center gap-2.5 rounded-lg pr-2 text-sm font-bold tracking-tight text-slate-900">
+        <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-teal-700 text-xs font-extrabold text-white shadow-sm">
+          AM
+        </span>
+        <span class="truncate">Axel Jair Monteverdi</span>
+      </a>
+
+      <!-- Desktop nav -->
+      <nav aria-label="Navegación principal" class="hidden md:flex md:items-center md:gap-1">
+        <a href="#experiencia" class="focus-ring inline-flex min-h-[44px] items-center rounded-lg px-3 text-sm font-medium text-slate-600 transition-colors hover:bg-slate-200/70 hover:text-slate-900">
+          Experiencia
+        </a>
+        <a href="#habilidades" class="focus-ring inline-flex min-h-[44px] items-center rounded-lg px-3 text-sm font-medium text-slate-600 transition-colors hover:bg-slate-200/70 hover:text-slate-900">
+          Habilidades
+        </a>
+        <a href="#facuhelps" data-ai-only class="focus-ring inline-flex min-h-[44px] items-center rounded-lg px-3 text-sm font-medium text-slate-600 transition-colors hover:bg-slate-200/70 hover:text-slate-900">
+          FacuHelps
+        </a>
+        <a href="#formacion" class="focus-ring inline-flex min-h-[44px] items-center rounded-lg px-3 text-sm font-medium text-slate-600 transition-colors hover:bg-slate-200/70 hover:text-slate-900">
+          Formación
+        </a>
+        <a href="#contacto" class="focus-ring ml-2 inline-flex min-h-[44px] items-center rounded-lg bg-teal-700 px-4 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-teal-800">
+          Contacto
+        </a>
+      </nav>
+
+      <!-- Mobile menu button (min 44x44) -->
+      <button
+        id="mobileMenuBtn"
+        type="button"
+        aria-expanded="false"
+        aria-controls="mobileNav"
+        aria-label="Abrir menú de navegación"
+        class="focus-ring inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-700 shadow-sm transition-colors hover:bg-slate-100 md:hidden"
+      >
+        <svg id="menuIconOpen" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg id="menuIconClose" class="hidden h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile nav panel -->
+    <nav id="mobileNav" aria-label="Navegación móvil" class="hidden border-t border-slate-200 bg-white px-4 py-3 shadow-sm md:hidden">
+      <div class="mx-auto flex max-w-6xl flex-col gap-1">
+        <a href="#experiencia" class="mobile-nav-link focus-ring inline-flex min-h-[44px] items-center rounded-lg px-3 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900">
+          Experiencia
+        </a>
+        <a href="#habilidades" class="mobile-nav-link focus-ring inline-flex min-h-[44px] items-center rounded-lg px-3 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900">
+          Habilidades
+        </a>
+        <a href="#facuhelps" data-ai-only class="mobile-nav-link focus-ring inline-flex min-h-[44px] items-center rounded-lg px-3 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900">
+          FacuHelps
+        </a>
+        <a href="#formacion" class="mobile-nav-link focus-ring inline-flex min-h-[44px] items-center rounded-lg px-3 text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900">
+          Formación y credenciales
+        </a>
+        <a href="#contacto" class="mobile-nav-link focus-ring mt-1 inline-flex min-h-[44px] items-center justify-center rounded-lg bg-teal-700 px-4 text-sm font-semibold text-white hover:bg-teal-800">
+          Contacto
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <!-- Hero -->
+    <section class="relative overflow-hidden border-b border-slate-200 bg-gradient-to-b from-white to-slate-50">
+      <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
+        <!-- Status & Location -->
+        <div class="flex flex-wrap items-center gap-x-2.5 gap-y-2 text-xs sm:text-sm">
+          <span class="inline-flex items-center gap-1.5 rounded-full border border-teal-200 bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-800">
+            <span class="h-2 w-2 rounded-full bg-teal-600" aria-hidden="true"></span>
+            Disponible
+          </span>
+          <span class="inline-flex items-center gap-1.5 font-medium text-slate-700">
+            <svg class="h-4 w-4 shrink-0 text-teal-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+            Villa del Parque, CABA, Argentina
+          </span>
+        </div>
+        <p class="mt-2 text-xs text-slate-500 sm:text-sm">
+          Modalidad: CABA o híbrido (Villa del Parque, Monte Castro, Retiro/Microcentro, Belgrano/Núñez).
+        </p>
+
+        <!-- Mode Switcher -->
+        <div class="mt-6 flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-3">
+          <span class="text-xs font-semibold uppercase tracking-wider text-slate-500">
+            Enfoque del portfolio:
+          </span>
+          <div role="group" aria-label="Selector de enfoque del portfolio" class="inline-flex w-full max-w-sm rounded-xl border border-slate-200 bg-slate-100 p-1 sm:w-auto">
+            <button
+              id="modeAiBtn"
+              type="button"
+              aria-pressed="true"
+              data-mode="ai"
+              class="mode-switch-btn focus-ring inline-flex min-h-[44px] flex-1 items-center justify-center whitespace-nowrap rounded-lg px-4 text-sm font-semibold transition-colors sm:flex-none"
+            >
+              Con enfoque IA
+            </button>
+            <button
+              id="modeClassicBtn"
+              type="button"
+              aria-pressed="false"
+              data-mode="classic"
+              class="mode-switch-btn focus-ring inline-flex min-h-[44px] flex-1 items-center justify-center whitespace-nowrap rounded-lg px-4 text-sm font-semibold transition-colors sm:flex-none"
+            >
+              Gestión clásica
+            </button>
+          </div>
+        </div>
+
+        <!-- Name & Main Copy -->
+        <div class="mt-7 max-w-3xl">
+          <h1 class="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-5xl lg:leading-[1.1]">
+            Axel Jair Monteverdi
+          </h1>
+          <p id="heroHeadline" class="mt-4 text-lg font-semibold text-teal-800 sm:text-xl">
+            Coordinación Operativa y Comercial · Gestión Administrativa, Ventas e IA aplicada.
+          </p>
+          <p id="heroDescription" class="mt-3 text-base leading-relaxed text-slate-600 sm:text-lg">
+            Más de 14 años de experiencia continua en coordinación operativa, gestión administrativa y desarrollo comercial. Especializado en liderazgo de equipos, negociación con proveedores, facturación, control de flujo de caja y comercio exterior, integrando herramientas de IA generativa para productividad y procesos.
+          </p>
+        </div>
+
+        <!-- Target roles -->
+        <div class="mt-6">
+          <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">
+            Roles objetivo
+          </p>
+          <ul class="mt-2.5 flex flex-wrap gap-2">
+            <li class="rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-700">Coordinador Administrativo</li>
+            <li class="rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-700">Coordinador / Líder Comercial</li>
+            <li class="rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-700">Ejecutivo Comercial</li>
+            <li class="rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-700">Operaciones de Comercio Exterior</li>
+            <li class="rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-700">Analista de Facturación / Compras</li>
+            <li data-ai-only class="rounded-full border border-teal-200 bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-800">Productividad y Procesos con IA</li>
+          </ul>
+        </div>
+
+        <!-- CTA Buttons -->
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+          <button
+            id="openCvModalBtn"
+            type="button"
+            class="focus-ring inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl bg-teal-700 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-teal-800 sm:w-auto"
+          >
+            <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+            </svg>
+            Ver opciones de CV
+          </button>
+
+          <button
+            type="button"
+            data-copy="Monteverdiaxel@gmail.com"
+            data-copy-label="Email copiado"
+            class="focus-ring inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-slate-800 shadow-sm transition-colors hover:border-teal-600 hover:bg-teal-50 hover:text-teal-800 sm:w-auto"
+          >
+            <svg class="h-4 w-4 shrink-0 text-teal-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+            </svg>
+            Copiar email
+          </button>
+
+          <a
+            href="https://linkedin.com/in/monteverdiaxel"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="focus-ring inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl border border-slate-200 bg-slate-100 px-5 py-2.5 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-200 hover:text-slate-900 sm:w-auto"
+          >
+            <svg class="h-4 w-4 shrink-0 text-teal-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+            </svg>
+            LinkedIn
+          </a>
+        </div>
+
+        <!-- Metrics Grid -->
+        <dl class="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-3">
+          <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <dt class="text-xs font-semibold uppercase tracking-wider text-slate-500">Trayectoria</dt>
+            <dd class="mt-2 text-2xl font-extrabold tracking-tight text-slate-900">+14 años</dd>
+            <p class="mt-1 text-sm text-slate-600">Experiencia continua operativa, administrativa y comercial</p>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <dt class="text-xs font-semibold uppercase tracking-wider text-slate-500">Liderazgo</dt>
+            <dd class="mt-2 text-2xl font-extrabold tracking-tight text-slate-900">~13 años</dd>
+            <p class="mt-1 text-sm text-slate-600">Supervisión de equipos operativos en Casa Basile (2010–2023)</p>
+          </div>
+
+          <div id="thirdMetricCard" class="rounded-2xl border border-teal-200 bg-teal-50/60 p-5 shadow-sm transition-colors">
+            <dt id="thirdMetricLabel" class="text-xs font-semibold uppercase tracking-wider text-teal-800">Enfoque IA</dt>
+            <dd id="thirdMetricValue" class="mt-2 text-2xl font-extrabold tracking-tight text-teal-900">5 módulos IA</dd>
+            <p id="thirdMetricDesc" class="mt-1 text-sm text-teal-900/80">FacuHelps · 12 herramientas PDF y 34 materias</p>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Work Experience (from CVs) -->
+    <section id="experiencia" class="scroll-mt-20 py-14 sm:py-16">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <p class="text-xs font-semibold uppercase tracking-wider text-teal-700">Trayectoria laboral</p>
+          <h2 class="mt-2 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+            Experiencia profesional
+          </h2>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600 sm:text-base">
+            Recorrido continuo en gestión operativa, ventas corporativas y minoristas, administración financiera, compras, logística y comercio exterior.
+          </p>
+        </div>
+
+        <div class="mt-8 space-y-4">
+          <!-- Haixing Bijouterie -->
+          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+            <div class="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between">
+              <div>
+                <h3 class="text-lg font-bold text-slate-900">Haixing Bijouterie — Coordinador Junior</h3>
+                <p class="text-xs font-medium text-slate-500">Buenos Aires</p>
+              </div>
+              <span class="inline-flex w-fit items-center rounded-full border border-teal-200 bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-800">
+                08/2023 – Actualidad
+              </span>
+            </div>
+            <ul class="mt-4 space-y-2 text-sm leading-relaxed text-slate-600">
+              <li class="flex items-start gap-2.5">
+                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-700" aria-hidden="true"></span>
+                <span>Gestión integral del ciclo de ventas corporativas y minoristas, con asesoramiento personalizado y posventa.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-700" aria-hidden="true"></span>
+                <span>Supervisión de recepción de mercadería y control de calidad para asegurar estándares previos a la venta.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-700" aria-hidden="true"></span>
+                <span>Administración de canales digitales y redes sociales orientados a la captación y fidelización de clientes.</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Comercio Propio (Cortinas Roller) -->
+          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+            <div class="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between">
+              <div>
+                <h3 class="text-lg font-bold text-slate-900">Comercio Propio (Cortinas Roller) — Gestión Integral</h3>
+                <p class="text-xs font-medium text-slate-500">Buenos Aires</p>
+              </div>
+              <span class="inline-flex w-fit items-center rounded-full border border-teal-200 bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-800">
+                05/2019 – Actualidad
+              </span>
+            </div>
+            <ul class="mt-4 space-y-2 text-sm leading-relaxed text-slate-600">
+              <li class="flex items-start gap-2.5">
+                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-700" aria-hidden="true"></span>
+                <span>Dirección administrativa y financiera: presupuestos a medida, facturación, cobranzas y control de cuentas.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-700" aria-hidden="true"></span>
+                <span>Negociación directa y compras con proveedores del sector textil y técnico, optimizando costos y plazos.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-700" aria-hidden="true"></span>
+                <span>Coordinación logística de entregas e instalaciones en domicilio, garantizando cumplimiento y posventa.</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Casa Basile -->
+          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+            <div class="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between">
+              <div>
+                <h3 class="text-lg font-bold text-slate-900">Casa Basile — Coordinador Operativo y Comercial</h3>
+                <p class="text-xs font-medium text-slate-500">Buenos Aires</p>
+              </div>
+              <span class="inline-flex w-fit items-center rounded-full border border-slate-200 bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-700">
+                11/2010 – 08/2023
+              </span>
+            </div>
+            <ul class="mt-4 space-y-2 text-sm leading-relaxed text-slate-600">
+              <li class="flex items-start gap-2.5">
+                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-700" aria-hidden="true"></span>
+                <span>Liderazgo y supervisión de equipos operativos durante casi 13 años, organizando turnos y flujos de trabajo.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-700" aria-hidden="true"></span>
+                <span>Gestión administrativa general: arqueos, control de flujo de caja, bancos, facturación y stock de almacén.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-700" aria-hidden="true"></span>
+                <span>Intervención operativa en comercio exterior, seguimiento de embarques y recepción de mercadería.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-700" aria-hidden="true"></span>
+                <span>Coordinación comercial con clientes corporativos y particulares, asesoramiento técnico, control de calidad de producto terminado y provisión de insumos a equipos colocadores.</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills, Tools & Languages -->
+    <section id="habilidades" class="scroll-mt-20 border-t border-slate-200 bg-white py-14 sm:py-16">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <p class="text-xs font-semibold uppercase tracking-wider text-teal-700">Competencias</p>
+          <h2 class="mt-2 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+            Habilidades, herramientas e idiomas
+          </h2>
+        </div>
+
+        <div class="mt-8 grid grid-cols-1 gap-4 md:grid-cols-3">
+          <article class="rounded-2xl border border-slate-200 bg-slate-50 p-5">
+            <h3 class="text-sm font-bold text-slate-900">Gestión Comercial y Operativa</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">
+              Liderazgo de equipos, Logística, Atención B2B/B2C, Negociación con proveedores, Presupuestación, Control de calidad y stock.
+            </p>
+          </article>
+
+          <article class="rounded-2xl border border-slate-200 bg-slate-50 p-5">
+            <h3 class="text-sm font-bold text-slate-900">Administración y Comercio Exterior</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">
+              Facturación, Cuentas corrientes, Flujo de caja y bancos, Seguimiento de embarques.
+            </p>
+          </article>
+
+          <article class="rounded-2xl border border-slate-200 bg-slate-50 p-5">
+            <h3 class="text-sm font-bold text-slate-900">
+              Software<span data-ai-only>, IA</span> y Comunicación Digital
+            </h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">
+              Microsoft Excel, Microsoft Word, Paquete Adobe, Gestión de Redes Sociales<span data-ai-only>, Herramientas de IA generativa (productividad, redacción comercial y análisis)</span>.
+            </p>
+          </article>
+        </div>
+
+        <div class="mt-4 rounded-2xl border border-slate-200 bg-slate-50 p-5">
+          <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+            <h3 class="text-sm font-bold text-slate-900">Idiomas</h3>
+            <div class="flex flex-wrap gap-2 text-xs font-semibold">
+              <span class="rounded-full border border-slate-200 bg-white px-3 py-1 text-slate-800">Español · Nativo</span>
+              <span class="rounded-full border border-slate-200 bg-white px-3 py-1 text-slate-800">Inglés · Intermedio</span>
+              <span class="rounded-full border border-slate-200 bg-white px-3 py-1 text-slate-800">Portugués · Intermedio</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Case Study: FacuHelps (AI Mode Only) -->
+    <section id="facuhelps" data-ai-only class="scroll-mt-20 border-y border-slate-200 bg-slate-50 py-14 sm:py-16">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <span class="inline-flex items-center rounded-full border border-teal-200 bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-800">
+              Caso de estudio destacado
+            </span>
+            <h2 class="mt-3 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+              FacuHelps
+            </h2>
+            <p class="mt-1 text-sm text-slate-600 sm:text-base">
+              Plataforma web privada de organización académica y flujos con IA — caso de producto y operaciones.
+            </p>
+          </div>
+          <p class="text-xs font-medium text-slate-500">
+            Sin datos privados, enlaces editables ni API keys
+          </p>
+        </div>
+
+        <div class="mt-8 grid grid-cols-1 gap-8 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7 lg:grid-cols-12 lg:items-center">
+          <!-- Copy -->
+          <div class="lg:col-span-7">
+            <h3 class="text-lg font-bold text-slate-900 sm:text-xl">
+              Organización académica y productividad operativa en un único entorno
+            </h3>
+            <p class="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base">
+              FacuHelps centraliza flujos de estudio, documentos y seguimiento curricular en una plataforma web privada diseñada para uso real. Incluye 5 módulos con IA, un Taller de PDFs con 12 herramientas, Taller de Excel y seguimiento de las 34 materias del Plan 504 de Comunicación Social (UBA).
+            </p>
+
+            <!-- Feature counters -->
+            <div class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
+              <div class="rounded-xl border border-slate-200 bg-slate-50 p-3.5">
+                <p class="text-xl font-extrabold text-teal-700">5</p>
+                <p class="mt-0.5 text-xs font-semibold text-slate-900">Módulos con IA</p>
+              </div>
+              <div class="rounded-xl border border-slate-200 bg-slate-50 p-3.5">
+                <p class="text-xl font-extrabold text-teal-700">12</p>
+                <p class="mt-0.5 text-xs font-semibold text-slate-900">Herramientas PDF</p>
+              </div>
+              <div class="rounded-xl border border-slate-200 bg-slate-50 p-3.5">
+                <p class="text-xl font-extrabold text-teal-700">Excel</p>
+                <p class="mt-0.5 text-xs font-semibold text-slate-900">Taller práctico</p>
+              </div>
+              <div class="rounded-xl border border-slate-200 bg-slate-50 p-3.5">
+                <p class="text-xl font-extrabold text-teal-700">34</p>
+                <p class="mt-0.5 text-xs font-semibold text-slate-900">Materias Plan 504</p>
+              </div>
+            </div>
+
+            <!-- 5 AI Modules list -->
+            <div class="mt-5">
+              <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">
+                Los 5 módulos de IA
+              </p>
+              <ul class="mt-2 flex flex-wrap gap-2 text-xs font-medium text-teal-900">
+                <li class="rounded-lg border border-teal-200 bg-teal-50 px-2.5 py-1">Transcriptor de clases</li>
+                <li class="rounded-lg border border-teal-200 bg-teal-50 px-2.5 py-1">Traductor de papers EN↔ES</li>
+                <li class="rounded-lg border border-teal-200 bg-teal-50 px-2.5 py-1">Cuaderno de Estudio</li>
+                <li class="rounded-lg border border-teal-200 bg-teal-50 px-2.5 py-1">Inglés</li>
+                <li class="rounded-lg border border-teal-200 bg-teal-50 px-2.5 py-1">Reescritor Académico</li>
+              </ul>
+            </div>
+
+            <div class="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
+              <button
+                id="openFacuHelpsModalBtn"
+                type="button"
+                class="focus-ring inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl bg-teal-700 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-teal-800 sm:w-auto"
+              >
+                <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                Ver desglose del caso
+              </button>
+              <span class="text-xs text-slate-500">
+                Problema · Solución · Criterio clave
+              </span>
+            </div>
+          </div>
+
+          <!-- Clean schematic preview card (no private data or external links) -->
+          <div class="lg:col-span-5">
+            <div class="overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 shadow-sm">
+              <div class="flex items-center justify-between border-b border-slate-200 bg-slate-100/90 px-4 py-2.5">
+                <div class="flex items-center gap-1.5" aria-hidden="true">
+                  <span class="h-2.5 w-2.5 rounded-full bg-slate-300"></span>
+                  <span class="h-2.5 w-2.5 rounded-full bg-slate-300"></span>
+                  <span class="h-2.5 w-2.5 rounded-full bg-slate-300"></span>
+                </div>
+                <span class="text-[11px] font-semibold tracking-wide text-slate-500">
+                  FacuHelps · Mapa funcional
+                </span>
+              </div>
+              <div class="space-y-3 p-5">
+                <div class="rounded-xl border border-teal-100 bg-teal-50/70 p-3.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="text-xs font-bold text-teal-900">Flujos con IA</span>
+                    <span class="rounded-full bg-teal-700 px-2 py-0.5 text-[11px] font-semibold text-white">5 módulos</span>
+                  </div>
+                  <p class="mt-1 text-xs leading-relaxed text-teal-900/80">
+                    Transcriptor de clases, Traductor de papers EN↔ES, Cuaderno de Estudio, Inglés y Reescritor Académico.
+                  </p>
+                </div>
+
+                <div class="rounded-xl border border-slate-200 bg-white p-3.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="text-xs font-bold text-slate-800">Taller de PDFs</span>
+                    <span class="rounded-full bg-slate-200 px-2 py-0.5 text-[11px] font-semibold text-slate-700">12 herramientas</span>
+                  </div>
+                  <p class="mt-1 text-xs leading-relaxed text-slate-600">
+                    Utilidades agrupadas para trabajar sobre documentación académica y operativa sin cambiar de herramienta.
+                  </p>
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                  <div class="rounded-xl border border-slate-200 bg-white p-3">
+                    <span class="text-xs font-bold text-slate-800">Taller de Excel</span>
+                    <p class="mt-1 text-[11px] text-slate-600">Práctica aplicada</p>
+                  </div>
+                  <div class="rounded-xl border border-slate-200 bg-white p-3">
+                    <span class="text-xs font-bold text-slate-800">Plan 504 (UBA)</span>
+                    <p class="mt-1 text-[11px] text-slate-600">34 materias</p>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-2 border-t border-slate-200/70 pt-3 text-[11px] font-medium text-slate-500">
+                  <svg class="h-3.5 w-3.5 shrink-0 text-teal-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                  </svg>
+                  <span>Plataforma privada · sin datos ni API keys expuestas.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Credentials -->
+    <section id="formacion" class="scroll-mt-20 py-14 sm:py-16">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <p class="text-xs font-semibold uppercase tracking-wider text-teal-700">Formación continua</p>
+          <h2 class="mt-2 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
+            Formación y credenciales
+          </h2>
+        </div>
+
+        <!-- Academic Education (Always visible, faithful to CVs) -->
+        <div class="mt-8 space-y-4">
+          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+            <div class="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
+              <div class="flex items-start gap-4">
+                <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-teal-50 text-teal-700">
+                  <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M12 14l9-5-9-5-9 5 9 5z" />
+                    <path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="text-lg font-bold text-slate-900">
+                    Licenciatura en Ciencias de la Comunicación Social
+                  </h3>
+                  <p class="mt-1 text-sm font-medium text-slate-600">
+                    Universidad de Buenos Aires (UBA, FSOC) · Plan 504
+                  </p>
+                </div>
+              </div>
+              <span class="inline-flex w-fit items-center rounded-full border border-teal-200 bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-800">
+                2024 – En curso
+              </span>
+            </div>
+          </article>
+
+          <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
+            <article class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+              <div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
+                <div>
+                  <h3 class="text-base font-bold text-slate-900">Formación Intensiva en Idioma Inglés</h3>
+                  <p class="mt-0.5 text-sm text-slate-600">Instituto London House</p>
+                </div>
+                <span class="inline-flex w-fit items-center rounded-full border border-slate-200 bg-slate-100 px-2.5 py-0.5 text-xs font-semibold text-slate-700">
+                  2014 – 2018
+                </span>
+              </div>
+            </article>
+
+            <article class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+              <div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
+                <div>
+                  <h3 class="text-base font-bold text-slate-900">Bachiller en Ciencias Sociales y Humanidades</h3>
+                  <p class="mt-0.5 text-sm text-slate-600">Colegio N° 19 “Luis Pasteur”</p>
+                </div>
+                <span class="inline-flex w-fit items-center rounded-full border border-slate-200 bg-slate-100 px-2.5 py-0.5 text-xs font-semibold text-slate-700">
+                  Finalizado
+                </span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- AI Courses & Certifications (Toggleable with mode selector) -->
+        <div id="certificaciones" data-ai-only class="mt-8">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="text-sm font-bold uppercase tracking-wider text-slate-500">
+              Cursos y certificaciones en IA
+            </h3>
+            <span class="text-xs font-medium text-teal-700">
+              Visible en modo IA
+            </span>
+          </div>
+
+          <div class="mt-4 space-y-4">
+            <!-- BLOQUE_CERTIFICADOS_IA -->
+            <article class="rounded-2xl border border-teal-200 bg-white p-6 shadow-sm">
+              <div class="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+                <div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="inline-flex items-center rounded-full bg-teal-50 px-2.5 py-0.5 text-xs font-semibold text-teal-800 ring-1 ring-inset ring-teal-200">
+                      DataCamp
+                    </span>
+                    <span class="text-xs font-medium text-slate-500">
+                      Statement of Accomplishment #852,293
+                    </span>
+                  </div>
+                  <h4 class="mt-2.5 text-lg font-bold text-slate-900">
+                    Introduction to AI for Work
+                  </h4>
+                  <p class="mt-1 text-sm text-slate-600">
+                    Completado el 24 de diciembre de 2026 · Duración: 2 hrs – 4 hrs 30 mins
+                  </p>
+                </div>
+
+                <button
+                  type="button"
+                  data-open-cert
+                  data-cert-issuer="DataCamp"
+                  data-cert-title="Introduction to AI for Work"
+                  data-cert-type="Statement of Accomplishment"
+                  data-cert-id="#852,293"
+                  data-cert-date="24 de diciembre de 2026"
+                  data-cert-duration="2 hrs – 4 hrs 30 mins"
+                  data-cert-file="assets/certificados/certificate-ai-for-work.pdf"
+                  class="focus-ring inline-flex min-h-[44px] w-full shrink-0 items-center justify-center gap-2 rounded-xl border border-teal-700 bg-white px-4 py-2.5 text-sm font-semibold text-teal-700 transition-colors hover:bg-teal-700 hover:text-white sm:w-auto"
+                >
+                  <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                  </svg>
+                  Ver constancia
+                </button>
+              </div>
+            </article>
+
+            <!-- Dashed block ready for future courses or certifications -->
+            <div class="rounded-2xl border-2 border-dashed border-slate-300 bg-slate-50/80 p-6 text-center">
+              <div class="mx-auto flex h-10 w-10 items-center justify-center rounded-full border border-dashed border-slate-300 bg-white text-slate-400">
+                <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+                </svg>
+              </div>
+              <p class="mt-3 text-sm font-semibold text-slate-700">
+                Próximos cursos y certificaciones
+              </p>
+              <p class="mt-1 text-xs text-slate-500">
+                Espacio reservado para sumar nuevas constancias en PDF dentro de <code class="rounded bg-slate-200/70 px-1.5 py-0.5 font-mono text-[11px] text-slate-700">assets/certificados/</code>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Block (Dark) -->
+    <section id="contacto" class="scroll-mt-20 bg-slate-900 py-14 text-white sm:py-16">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
+          <div class="lg:col-span-6">
+            <span class="inline-flex items-center gap-1.5 rounded-full border border-teal-400/30 bg-teal-400/10 px-3 py-1 text-xs font-semibold text-teal-300">
+              <span class="h-2 w-2 rounded-full bg-teal-400" aria-hidden="true"></span>
+              Disponible · CABA o híbrido
+            </span>
+            <h2 class="mt-4 text-2xl font-bold tracking-tight text-white sm:text-3xl">
+              ¿Conversamos sobre una posición?
+            </h2>
+            <p class="mt-3 text-sm leading-relaxed text-slate-300 sm:text-base">
+              Villa del Parque, CABA, Argentina. Disponibilidad presencial o híbrida en Villa del Parque, Monte Castro, Retiro/Microcentro y Belgrano/Núñez.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-3 text-sm">
+              <a
+                href="https://linkedin.com/in/monteverdiaxel"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="focus-ring inline-flex min-h-[44px] items-center gap-1.5 rounded-lg border border-slate-700 px-3.5 text-sm font-medium text-teal-300 transition-colors hover:border-teal-400 hover:bg-slate-800"
+              >
+                linkedin.com/in/monteverdiaxel
+                <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="space-y-3 lg:col-span-6">
+            <!-- Email card -->
+            <div class="flex flex-col gap-3 rounded-2xl border border-slate-800 bg-slate-800/70 p-4 sm:flex-row sm:items-center sm:justify-between">
+              <div class="min-w-0">
+                <p class="text-xs font-medium uppercase tracking-wider text-slate-400">Email</p>
+                <p class="mt-0.5 truncate text-sm font-semibold text-white sm:text-base">
+                  Monteverdiaxel@gmail.com
+                </p>
+              </div>
+              <button
+                type="button"
+                data-copy="Monteverdiaxel@gmail.com"
+                data-copy-label="Email copiado"
+                class="focus-ring inline-flex min-h-[44px] w-full shrink-0 items-center justify-center gap-2 rounded-xl border border-slate-600 bg-slate-900/60 px-4 text-sm font-semibold text-white transition-colors hover:border-teal-400 hover:bg-teal-900/40 sm:w-auto"
+              >
+                <svg class="h-4 w-4 shrink-0 text-teal-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                Copiar email
+              </button>
+            </div>
+
+            <!-- Phone / WhatsApp card -->
+            <div class="flex flex-col gap-3 rounded-2xl border border-slate-800 bg-slate-800/70 p-4 sm:flex-row sm:items-center sm:justify-between">
+              <div class="min-w-0">
+                <p class="text-xs font-medium uppercase tracking-wider text-slate-400">Teléfono / WhatsApp</p>
+                <p class="mt-0.5 text-sm font-semibold text-white sm:text-base">
+                  +54 9 11 5913-8494
+                </p>
+              </div>
+              <div class="flex flex-col gap-2 sm:flex-row sm:items-center">
+                <button
+                  type="button"
+                  data-copy="+54 9 11 5913-8494"
+                  data-copy-label="Teléfono copiado"
+                  class="focus-ring inline-flex min-h-[44px] w-full shrink-0 items-center justify-center gap-2 rounded-xl border border-slate-600 bg-slate-900/60 px-4 text-sm font-semibold text-white transition-colors hover:border-teal-400 hover:bg-teal-900/40 sm:w-auto"
+                >
+                  <svg class="h-4 w-4 shrink-0 text-teal-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                  </svg>
+                  Copiar
+                </button>
+                <a
+                  href="https://wa.me/5491159138494"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="focus-ring inline-flex min-h-[44px] w-full shrink-0 items-center justify-center rounded-xl border border-teal-500/40 bg-teal-500/15 px-4 text-sm font-semibold text-teal-200 transition-colors hover:bg-teal-500/25 sm:w-auto"
+                >
+                  WhatsApp
+                </a>
+              </div>
+            </div>
+
+            <!-- Primary Mailto button -->
+            <a
+              href="mailto:Monteverdiaxel@gmail.com"
+              class="focus-ring inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-xl bg-teal-600 px-5 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-teal-500"
+            >
+              <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+              Enviar correo (mailto)
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-800 bg-slate-950 py-6 text-slate-400">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-2 px-4 text-xs sm:flex-row sm:px-6 lg:px-8">
+      <p>© <span id="currentYear">2026</span> Axel Jair Monteverdi. Portfolio profesional.</p>
+      <p>Villa del Parque, CABA, Argentina</p>
+    </div>
+  </footer>
+
+  <!-- Modal: Opciones de CV -->
+  <div
+    id="cvModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/60 p-4 backdrop-blur-sm"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cvModalTitle"
+  >
+    <div class="modal-panel w-full max-w-md rounded-2xl border border-slate-200 bg-white p-6 shadow-2xl">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <h3 id="cvModalTitle" class="text-lg font-bold text-slate-900">Opciones de CV</h3>
+          <p class="mt-1 text-sm text-slate-600">
+            Elegí la versión en PDF que mejor se adapte a la búsqueda.
+          </p>
+        </div>
+        <button
+          type="button"
+          data-close-modal="cvModal"
+          aria-label="Cerrar ventana"
+          class="focus-ring inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-lg text-slate-500 transition-colors hover:bg-slate-100 hover:text-slate-900"
+        >
+          <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="mt-5 space-y-3">
+        <a
+          href="assets/cv/CV_Axel_Jair_Monteverdi_con_IA.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="focus-ring flex min-h-[44px] items-center justify-between gap-3 rounded-xl border border-teal-200 bg-teal-50/70 p-4 text-left transition-colors hover:border-teal-600 hover:bg-teal-50"
+        >
+          <div>
+            <p class="text-sm font-bold text-teal-950">CV con enfoque IA</p>
+            <p class="mt-0.5 text-xs text-teal-900/80">
+              Incluye herramientas de IA generativa aplicadas a productividad, redacción comercial y análisis.
+            </p>
+          </div>
+          <svg class="h-5 w-5 shrink-0 text-teal-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+          </svg>
+        </a>
+
+        <a
+          href="assets/cv/CV_Axel_Jair_Monteverdi_sin_IA.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="focus-ring flex min-h-[44px] items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 text-left transition-colors hover:border-slate-400 hover:bg-slate-50"
+        >
+          <div>
+            <p class="text-sm font-bold text-slate-900">CV Gestión clásica</p>
+            <p class="mt-0.5 text-xs text-slate-600">
+              Coordinación operativa y comercial, gestión administrativa, ventas, proveedores y comercio exterior.
+            </p>
+          </div>
+          <svg class="h-5 w-5 shrink-0 text-slate-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+          </svg>
+        </a>
+      </div>
+
+      <div class="mt-5 flex justify-end">
+        <button
+          type="button"
+          data-close-modal="cvModal"
+          class="focus-ring inline-flex min-h-[44px] items-center justify-center rounded-xl border border-slate-300 bg-white px-4 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-100"
+        >
+          Cerrar
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: FacuHelps desglose -->
+  <div
+    id="facuHelpsModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/60 p-4 backdrop-blur-sm"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="facuHelpsModalTitle"
+  >
+    <div class="modal-panel max-h-[90vh] w-full max-w-xl overflow-y-auto rounded-2xl border border-slate-200 bg-white p-6 shadow-2xl">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span class="inline-flex items-center rounded-full bg-teal-50 px-2.5 py-0.5 text-xs font-semibold text-teal-800 ring-1 ring-inset ring-teal-200">
+            Producto y operaciones con IA
+          </span>
+          <h3 id="facuHelpsModalTitle" class="mt-2 text-xl font-bold text-slate-900">
+            FacuHelps — Desglose del caso
+          </h3>
+        </div>
+        <button
+          type="button"
+          data-close-modal="facuHelpsModal"
+          aria-label="Cerrar ventana"
+          class="focus-ring inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-lg text-slate-500 transition-colors hover:bg-slate-100 hover:text-slate-900"
+        >
+          <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="mt-5 space-y-4">
+        <div class="rounded-xl border border-slate-200 bg-slate-50 p-4">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-teal-800">Problema</h4>
+          <p class="mt-1.5 text-sm leading-relaxed text-slate-700">
+            El trabajo académico diario (clases, papers en inglés, apuntes, PDFs, planillas y avance del plan de estudios) suele quedar disperso entre múltiples aplicaciones y archivos sueltos, generando fricción y pérdida de tiempo.
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-slate-200 bg-slate-50 p-4">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-teal-800">Solución</h4>
+          <p class="mt-1.5 text-sm leading-relaxed text-slate-700">
+            Plataforma web privada que unifica la organización académica y flujos con IA en una sola interfaz:
+          </p>
+          <ul class="mt-2.5 space-y-1.5 text-sm text-slate-700">
+            <li class="flex items-start gap-2">
+              <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-700" aria-hidden="true"></span>
+              <span><strong>5 módulos con IA:</strong> Transcriptor de clases, Traductor de papers EN↔ES, Cuaderno de Estudio, Inglés y Reescritor Académico.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-700" aria-hidden="true"></span>
+              <span><strong>Taller de PDFs</strong> con 12 herramientas integradas para gestión documental.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-700" aria-hidden="true"></span>
+              <span><strong>Taller de Excel</strong> orientado a práctica aplicada.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-700" aria-hidden="true"></span>
+              <span><strong>Seguimiento de 34 materias</strong> del Plan 504 (Lic. en Ciencias de la Comunicación, UBA).</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="rounded-xl border border-teal-200 bg-teal-50/70 p-4">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-teal-900">Criterio clave</h4>
+          <p class="mt-1.5 text-sm leading-relaxed text-teal-950/90">
+            Priorizar utilidad operativa y simplicidad por sobre la complejidad técnica, manteniendo la plataforma como caso privado de producto y operaciones sin exponer datos personales, enlaces editables ni API keys.
+          </p>
+        </div>
+      </div>
+
+      <div class="mt-6 flex justify-end">
+        <button
+          type="button"
+          data-close-modal="facuHelpsModal"
+          class="focus-ring inline-flex min-h-[44px] items-center justify-center rounded-xl bg-teal-700 px-5 text-sm font-semibold text-white transition-colors hover:bg-teal-800"
+        >
+          Cerrar
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Constancia de Certificado -->
+  <div
+    id="certModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/60 p-4 backdrop-blur-sm"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="certModalTitle"
+  >
+    <div class="modal-panel w-full max-w-md rounded-2xl border border-slate-200 bg-white p-6 shadow-2xl">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span id="certModalIssuer" class="inline-flex items-center rounded-full bg-teal-50 px-2.5 py-0.5 text-xs font-semibold text-teal-800 ring-1 ring-inset ring-teal-200">
+            DataCamp
+          </span>
+          <h3 id="certModalTitle" class="mt-2 text-lg font-bold text-slate-900">
+            Introduction to AI for Work
+          </h3>
+        </div>
+        <button
+          type="button"
+          data-close-modal="certModal"
+          aria-label="Cerrar ventana"
+          class="focus-ring inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-lg text-slate-500 transition-colors hover:bg-slate-100 hover:text-slate-900"
+        >
+          <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <dl class="mt-5 divide-y divide-slate-200 rounded-xl border border-slate-200 bg-slate-50 text-sm">
+        <div class="flex items-center justify-between gap-4 px-4 py-3">
+          <dt class="font-medium text-slate-500">Tipo</dt>
+          <dd id="certModalType" class="text-right font-semibold text-slate-900">Statement of Accomplishment</dd>
+        </div>
+        <div class="flex items-center justify-between gap-4 px-4 py-3">
+          <dt class="font-medium text-slate-500">ID</dt>
+          <dd id="certModalId" class="text-right font-semibold text-slate-900">#852,293</dd>
+        </div>
+        <div class="flex items-center justify-between gap-4 px-4 py-3">
+          <dt class="font-medium text-slate-500">Fecha</dt>
+          <dd id="certModalDate" class="text-right font-semibold text-slate-900">24 de diciembre de 2026</dd>
+        </div>
+        <div class="flex items-center justify-between gap-4 px-4 py-3">
+          <dt class="font-medium text-slate-500">Duración</dt>
+          <dd id="certModalDuration" class="text-right font-semibold text-slate-900">2 hrs – 4 hrs 30 mins</dd>
+        </div>
+      </dl>
+
+      <div class="mt-5 flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
+        <button
+          type="button"
+          data-close-modal="certModal"
+          class="focus-ring inline-flex min-h-[44px] items-center justify-center rounded-xl border border-slate-300 bg-white px-4 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-100"
+        >
+          Cerrar
+        </button>
+        <a
+          id="certModalLink"
+          href="assets/certificados/certificate-ai-for-work.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="focus-ring inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-teal-700 px-4 text-sm font-semibold text-white transition-colors hover:bg-teal-800"
+        >
+          Abrir certificado PDF
+          <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div
+    id="toast"
+    role="status"
+    aria-live="polite"
+    class="pointer-events-none fixed bottom-5 left-1/2 z-[60] flex max-w-[calc(100vw-2rem)] -translate-x-1/2 translate-y-4 items-center gap-2 rounded-xl bg-slate-900 px-4 py-3 text-sm font-medium text-white opacity-0 shadow-xl ring-1 ring-white/10"
+  >
+    <svg class="h-4 w-4 shrink-0 text-teal-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+    </svg>
+    <span id="toastText">Copiado al portapapeles</span>
+  </div>
+
+  <script>
+    (function () {
+      const MODE_CONTENT = {
+        ai: {
+          headline: 'Coordinación Operativa y Comercial · Gestión Administrativa, Ventas e IA aplicada.',
+          description:
+            'Más de 14 años de experiencia continua en coordinación operativa, gestión administrativa y desarrollo comercial. Especializado en liderazgo de equipos, negociación con proveedores, facturación, control de flujo de caja y comercio exterior, integrando herramientas de IA generativa para productividad y procesos.',
+          metricLabel: 'Enfoque IA',
+          metricValue: '5 módulos IA',
+          metricDesc: 'FacuHelps · 12 herramientas PDF y 34 materias',
+          highlightMetric: true
+        },
+        classic: {
+          headline: 'Coordinación Operativa y Comercial · Gestión Administrativa y Ventas.',
+          description:
+            'Más de 14 años de experiencia continua en coordinación operativa, gestión administrativa y desarrollo comercial. Especializado en liderazgo de equipos, negociación con proveedores, facturación, control de flujo de caja y comercio exterior.',
+          metricLabel: 'Comex',
+          metricValue: 'Comex',
+          metricDesc: 'Seguimiento de embarques y recepción de mercadería',
+          highlightMetric: false
+        }
+      };
+
+      const modeAiBtn = document.getElementById('modeAiBtn');
+      const modeClassicBtn = document.getElementById('modeClassicBtn');
+      const heroHeadline = document.getElementById('heroHeadline');
+      const heroDescription = document.getElementById('heroDescription');
+      const thirdMetricCard = document.getElementById('thirdMetricCard');
+      const thirdMetricLabel = document.getElementById('thirdMetricLabel');
+      const thirdMetricValue = document.getElementById('thirdMetricValue');
+      const thirdMetricDesc = document.getElementById('thirdMetricDesc');
+      const aiOnlyElements = document.querySelectorAll('[data-ai-only]');
+
+      function setMode(mode) {
+        const isAi = mode === 'ai';
+        const content = MODE_CONTENT[mode];
+
+        modeAiBtn.setAttribute('aria-pressed', String(isAi));
+        modeClassicBtn.setAttribute('aria-pressed', String(!isAi));
+
+        heroHeadline.textContent = content.headline;
+        heroDescription.textContent = content.description;
+        thirdMetricLabel.textContent = content.metricLabel;
+        thirdMetricValue.textContent = content.metricValue;
+        thirdMetricDesc.textContent = content.metricDesc;
+
+        if (content.highlightMetric) {
+          thirdMetricCard.className = 'rounded-2xl border border-teal-200 bg-teal-50/60 p-5 shadow-sm transition-colors';
+          thirdMetricLabel.className = 'text-xs font-semibold uppercase tracking-wider text-teal-800';
+          thirdMetricValue.className = 'mt-2 text-2xl font-extrabold tracking-tight text-teal-900';
+          thirdMetricDesc.className = 'mt-1 text-sm text-teal-900/80';
+        } else {
+          thirdMetricCard.className = 'rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-colors';
+          thirdMetricLabel.className = 'text-xs font-semibold uppercase tracking-wider text-slate-500';
+          thirdMetricValue.className = 'mt-2 text-2xl font-extrabold tracking-tight text-slate-900';
+          thirdMetricDesc.className = 'mt-1 text-sm text-slate-600';
+        }
+
+        aiOnlyElements.forEach((el) => {
+          el.classList.toggle('is-hidden', !isAi);
+        });
+      }
+
+      modeAiBtn.addEventListener('click', () => setMode('ai'));
+      modeClassicBtn.addEventListener('click', () => setMode('classic'));
+
+      // Mobile menu
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileNav = document.getElementById('mobileNav');
+      const menuIconOpen = document.getElementById('menuIconOpen');
+      const menuIconClose = document.getElementById('menuIconClose');
+
+      function setMobileMenu(open) {
+        mobileMenuBtn.setAttribute('aria-expanded', String(open));
+        mobileMenuBtn.setAttribute('aria-label', open ? 'Cerrar menú de navegación' : 'Abrir menú de navegación');
+        mobileNav.classList.toggle('hidden', !open);
+        menuIconOpen.classList.toggle('hidden', open);
+        menuIconClose.classList.toggle('hidden', !open);
+      }
+
+      mobileMenuBtn.addEventListener('click', () => {
+        const isOpen = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+        setMobileMenu(!isOpen);
+      });
+
+      document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', () => setMobileMenu(false));
+      });
+
+      // Accessible modal helpers
+      let lastFocusedElement = null;
+
+      function openModal(modalId) {
+        const modal = document.getElementById(modalId);
+        if (!modal) return;
+        lastFocusedElement = document.activeElement;
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.classList.add('overflow-hidden');
+        const closeBtn = modal.querySelector('[data-close-modal]');
+        if (closeBtn) closeBtn.focus();
+      }
+
+      function closeModal(modalId) {
+        const modal = document.getElementById(modalId);
+        if (!modal || modal.classList.contains('hidden')) return;
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        document.body.classList.remove('overflow-hidden');
+        if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
+          lastFocusedElement.focus();
+        }
+      }
+
+      document.getElementById('openCvModalBtn').addEventListener('click', () => openModal('cvModal'));
+      document.getElementById('openFacuHelpsModalBtn').addEventListener('click', () => openModal('facuHelpsModal'));
+
+      // Dynamic certificate modal
+      document.querySelectorAll('[data-open-cert]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.getElementById('certModalIssuer').textContent = btn.dataset.certIssuer || '';
+          document.getElementById('certModalTitle').textContent = btn.dataset.certTitle || '';
+          document.getElementById('certModalType').textContent = btn.dataset.certType || '';
+          document.getElementById('certModalId').textContent = btn.dataset.certId || '';
+          document.getElementById('certModalDate').textContent = btn.dataset.certDate || '';
+          document.getElementById('certModalDuration').textContent = btn.dataset.certDuration || '';
+          document.getElementById('certModalLink').setAttribute('href', btn.dataset.certFile || '#');
+          openModal('certModal');
+        });
+      });
+
+      document.querySelectorAll('[data-close-modal]').forEach((btn) => {
+        btn.addEventListener('click', () => closeModal(btn.dataset.closeModal));
+      });
+
+      ['cvModal', 'facuHelpsModal', 'certModal'].forEach((id) => {
+        const modal = document.getElementById(id);
+        modal.addEventListener('click', (event) => {
+          if (event.target === modal) closeModal(id);
+        });
+      });
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') {
+          ['cvModal', 'facuHelpsModal', 'certModal'].forEach(closeModal);
+          setMobileMenu(false);
+        }
+      });
+
+      // Toast and clipboard copy without native browser dialogs
+      const toast = document.getElementById('toast');
+      const toastText = document.getElementById('toastText');
+      let toastTimer = null;
+
+      function showToast(message) {
+        toastText.textContent = message;
+        toast.classList.remove('opacity-0', 'translate-y-4');
+        toast.classList.add('opacity-100', 'translate-y-0');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toast.classList.add('opacity-0', 'translate-y-4');
+          toast.classList.remove('opacity-100', 'translate-y-0');
+        }, 2600);
+      }
+
+      async function copyText(text) {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(text);
+          return true;
+        }
+        const textarea = document.createElement('textarea');
+        textarea.value = text;
+        textarea.setAttribute('readonly', '');
+        textarea.style.position = 'fixed';
+        textarea.style.left = '-9999px';
+        document.body.appendChild(textarea);
+        textarea.select();
+        const ok = document.execCommand('copy');
+        document.body.removeChild(textarea);
+        return ok;
+      }
+
+      document.querySelectorAll('[data-copy]').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          const value = btn.dataset.copy || '';
+          const label = btn.dataset.copyLabel || 'Copiado';
+          try {
+            const ok = await copyText(value);
+            showToast(ok ? `${label}: ${value}` : `No se pudo copiar automáticamente: ${value}`);
+          } catch {
+            showToast(`No se pudo copiar automáticamente: ${value}`);
+          }
+        });
+      });
+
+      // Footer year
+      const yearEl = document.getElementById('currentYear');
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+
+      // Initialize default mode
+      setMode('ai');
+    })();
+  </script>
+</body>
+</html>
