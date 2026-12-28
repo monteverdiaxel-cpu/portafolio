@@ -512,7 +512,7 @@
               </ul>
             </div>
 
-            <div class="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
+            <div class="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
               <button
                 id="openFacuHelpsModalBtn"
                 type="button"
@@ -523,6 +523,18 @@
                 </svg>
                 Ver desglose del caso
               </button>
+              <a
+                href="https://www.facuhelps.me/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visitar FacuHelps en una nueva pestaña"
+                class="focus-ring inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl border border-teal-700 bg-white px-5 py-2.5 text-sm font-semibold text-teal-700 transition-colors hover:bg-teal-50 sm:w-auto"
+              >
+                Visitar FacuHelps
+                <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                </svg>
+              </a>
               <span class="text-xs text-slate-500">
                 Problema · Solución · Criterio clave
               </span>
@@ -578,7 +590,7 @@
                   <svg class="h-3.5 w-3.5 shrink-0 text-teal-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
                   </svg>
-                  <span>Plataforma privada · sin datos ni API keys expuestas.</span>
+                  <span>Los datos de cada usuario y su API key se guardan localmente en su navegador.</span>
                 </div>
               </div>
             </div>
@@ -703,20 +715,7 @@
               </div>
             </article>
 
-            <!-- Dashed block ready for future courses or certifications -->
-            <div class="rounded-2xl border-2 border-dashed border-slate-300 bg-slate-50/80 p-6 text-center">
-              <div class="mx-auto flex h-10 w-10 items-center justify-center rounded-full border border-dashed border-slate-300 bg-white text-slate-400">
-                <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
-                </svg>
-              </div>
-              <p class="mt-3 text-sm font-semibold text-slate-700">
-                Próximos cursos y certificaciones
-              </p>
-              <p class="mt-1 text-xs text-slate-500">
-                Espacio reservado para sumar nuevas constancias en PDF dentro de <code class="rounded bg-slate-200/70 px-1.5 py-0.5 font-mono text-[11px] text-slate-700">assets/certificados/</code>.
-              </p>
-            </div>
+            <!-- Para agregar un nuevo certificado, duplicá el bloque <article> de arriba y actualizá sus textos y atributos data-cert-*. -->
           </div>
         </div>
       </div>
