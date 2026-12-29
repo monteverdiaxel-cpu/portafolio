@@ -1,8 +1,16 @@
 # Carpeta de capturas
 
-Guardá en esta carpeta las capturas curadas de **FacuHelps** (por ejemplo, `facuhelps-home.png`, `facuhelps-modulos-ia.png` o `facuhelps-pdf.png`).
+Capturas reales de **FacuHelps** integradas en `index.html`:
 
-Antes de subir imágenes:
+- `Inicio.png` — Pantalla de inicio (también usada como `og:image` y `twitter:image`).
+- `Cuaderno.png` — Módulo Cuaderno IA (carga y configuración de audio).
+- `Transcripción.png` — Módulo Cuaderno IA (vista de transcripción con oradores). URL-encoded: `Transcripci%C3%B3n.png`.
+- `taller pdf.png` — Módulo Taller de PDFs. URL-encoded: `taller%20pdf.png`.
+- `Excel.png` — Módulo Taller de Excel (tabla y gráfico circular).
+
+> `Mi Carrera Plan 504` mantiene su vista esquemática en HTML hasta contar con una captura específica.
+
+Antes de subir nuevas imágenes:
 - Verificá que no aparezcan datos personales ni privados.
 - Verificá que no se muestren enlaces editables, tokens ni API keys.
 - Preferí formatos optimizados (`.webp` o `.png` livianos).

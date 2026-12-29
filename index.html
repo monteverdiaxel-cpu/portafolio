@@ -9,9 +9,12 @@
   <meta property="og:description" content="Ordeno procesos reales con criterio operativo e IA aplicada. Proyectos, casos prácticos, método y credenciales. Disponible en CABA / Híbrido." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://monteverdiaxel-cpu.github.io/portafolio/" />
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:image" content="https://monteverdiaxel-cpu.github.io/portafolio/assets/capturas/Inicio.png" />
+  <meta property="og:image:alt" content="Pantalla de inicio de FacuHelps, plataforma académica con accesos a Cuaderno IA, Organizador de Materias, Taller de PDFs, Mi Carrera y Taller de Excel" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Axel Jair Monteverdi | Portfolio Profesional" />
   <meta name="twitter:description" content="Ordeno procesos reales con criterio operativo e IA aplicada. Proyectos, casos prácticos, método y credenciales." />
+  <meta name="twitter:image" content="https://monteverdiaxel-cpu.github.io/portafolio/assets/capturas/Inicio.png" />
   <meta name="theme-color" content="#0f766e" />
   <link rel="canonical" href="https://monteverdiaxel-cpu.github.io/portafolio/" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Inter,Arial,sans-serif' font-size='26' font-weight='800' fill='%23ffffff'%3EAM%3C/text%3E%3C/svg%3E" />
@@ -233,15 +236,27 @@
           </a>
         </div>
 
-        <!-- Galería interactiva con 4 pestañas -->
+        <!-- Galería interactiva con 5 pestañas -->
         <div class="mt-8 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm sm:p-6">
           <div role="tablist" aria-label="Vistas de FacuHelps" class="flex flex-wrap gap-2">
             <button
-              id="tab-cuaderno"
+              id="tab-inicio"
               type="button"
               role="tab"
               aria-selected="true"
               tabindex="0"
+              aria-controls="panel-inicio"
+              data-tab-target="inicio"
+              class="gallery-tab focus-ring inline-flex min-h-[44px] items-center justify-center rounded-xl border px-3.5 text-xs font-semibold transition-colors sm:px-4 sm:text-sm"
+            >
+              Inicio
+            </button>
+            <button
+              id="tab-cuaderno"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              tabindex="-1"
               aria-controls="panel-cuaderno"
               data-tab-target="cuaderno"
               class="gallery-tab focus-ring inline-flex min-h-[44px] items-center justify-center rounded-xl border px-3.5 text-xs font-semibold transition-colors sm:px-4 sm:text-sm"
@@ -287,40 +302,111 @@
           </div>
 
           <div class="mt-5">
+            <!-- Panel 0: Inicio -->
+            <div id="panel-inicio" role="tabpanel" aria-labelledby="tab-inicio" data-gallery-panel="inicio" class="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-center">
+              <div class="lg:col-span-7">
+                <button
+                  type="button"
+                  data-zoom-src="assets/capturas/Inicio.png"
+                  data-zoom-alt="Pantalla de inicio de FacuHelps con barra lateral de módulos, accesos rápidos a SIU Guaraní y Campus Virtual, y tarjetas de Transcriptor &amp; Cuaderno IA, Organizador de Materias y Mi Carrera Plan 504"
+                  data-zoom-title="FacuHelps · Pantalla de inicio"
+                  data-zoom-caption="Vista principal de la plataforma académica con menú lateral, accesos directos y resumen de módulos."
+                  aria-label="Ampliar captura: Pantalla de inicio de FacuHelps"
+                  class="focus-ring group relative block w-full overflow-hidden rounded-xl border border-slate-200 bg-slate-950 text-left shadow-sm transition hover:border-teal-500"
+                >
+                  <img
+                    src="assets/capturas/Inicio.png"
+                    alt="Pantalla de inicio de FacuHelps con barra lateral de módulos, accesos rápidos a SIU Guaraní y Campus Virtual, y tarjetas de Transcriptor &amp; Cuaderno IA, Organizador de Materias y Mi Carrera Plan 504"
+                    loading="lazy"
+                    decoding="async"
+                    class="block aspect-video w-full object-contain transition-transform duration-200 group-hover:scale-[1.01]"
+                  />
+                  <span class="pointer-events-none absolute right-2.5 bottom-2.5 inline-flex items-center gap-1 rounded-lg bg-slate-900/85 px-2.5 py-1 text-[11px] font-semibold text-white shadow ring-1 ring-white/15">
+                    <svg class="h-3.5 w-3.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0zM11 8v6M8 11h6" />
+                    </svg>
+                    Ampliar
+                  </span>
+                </button>
+              </div>
+
+              <div class="lg:col-span-5">
+                <span class="text-xs font-semibold uppercase tracking-wider text-teal-700">Portada y accesos</span>
+                <h3 class="mt-1.5 text-xl font-bold text-slate-900">Inicio de FacuHelps</h3>
+                <p class="mt-2 text-sm leading-relaxed text-slate-600">
+                  Centraliza el acceso a todos los módulos académicos junto con enlaces directos a SIU Guaraní, Campus Virtual, respaldo local y estado de la IA.
+                </p>
+                <div class="mt-5">
+                  <button
+                    type="button"
+                    data-expand-view="inicio"
+                    class="focus-ring inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl border border-teal-700 bg-white px-4 text-sm font-semibold text-teal-700 transition-colors hover:bg-teal-700 hover:text-white sm:w-auto"
+                  >
+                    <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4" />
+                    </svg>
+                    Ampliar vista
+                  </button>
+                </div>
+              </div>
+            </div>
+
             <!-- Panel 1: Cuaderno IA -->
-            <div id="panel-cuaderno" role="tabpanel" aria-labelledby="tab-cuaderno" data-gallery-panel="cuaderno" class="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-center">
-              <!-- CAPTURA_REAL_CUADERNO: reemplazar este div esquemático por <img src="assets/capturas/cuaderno-ia.webp" alt="Vista del Cuaderno IA en FacuHelps" class="w-full rounded-xl border border-slate-200 object-cover" /> -->
-              <div class="overflow-hidden rounded-xl border border-slate-200 bg-slate-50 lg:col-span-7">
-                <div class="flex items-center justify-between border-b border-slate-200 bg-slate-100 px-4 py-2">
-                  <div class="flex items-center gap-1.5" aria-hidden="true">
-                    <span class="h-2.5 w-2.5 rounded-full bg-slate-300"></span>
-                    <span class="h-2.5 w-2.5 rounded-full bg-slate-300"></span>
-                    <span class="h-2.5 w-2.5 rounded-full bg-slate-300"></span>
-                  </div>
-                  <span class="text-[11px] font-semibold text-slate-600">FacuHelps · Cuaderno IA</span>
-                </div>
-                <div class="grid grid-cols-1 gap-2.5 p-4 sm:grid-cols-2">
-                  <div class="rounded-lg border border-teal-200 bg-teal-50/70 p-3">
-                    <p class="text-xs font-bold text-teal-900">Transcriptor de Clases</p>
-                    <p class="mt-0.5 text-[11px] text-teal-900/80">De audio o apuntes a texto claro</p>
-                  </div>
-                  <div class="rounded-lg border border-slate-200 bg-white p-3">
-                    <p class="text-xs font-bold text-slate-800">Traductor de Papers EN↔ES</p>
-                    <p class="mt-0.5 text-[11px] text-slate-600">Lectura académica bilingüe</p>
-                  </div>
-                  <div class="rounded-lg border border-slate-200 bg-white p-3">
-                    <p class="text-xs font-bold text-slate-800">Cuaderno de Estudio</p>
-                    <p class="mt-0.5 text-[11px] text-slate-600">Síntesis y organización por tema</p>
-                  </div>
-                  <div class="rounded-lg border border-slate-200 bg-white p-3">
-                    <p class="text-xs font-bold text-slate-800">Inglés</p>
-                    <p class="mt-0.5 text-[11px] text-slate-600">Práctica orientada a comprensión</p>
-                  </div>
-                  <div class="rounded-lg border border-slate-200 bg-white p-3 sm:col-span-2">
-                    <p class="text-xs font-bold text-slate-800">Reescritor Académico</p>
-                    <p class="mt-0.5 text-[11px] text-slate-600">Mejora de claridad, tono y estructura en textos propios</p>
-                  </div>
-                </div>
+            <div id="panel-cuaderno" role="tabpanel" aria-labelledby="tab-cuaderno" data-gallery-panel="cuaderno" class="hidden grid-cols-1 gap-6 lg:grid-cols-12 lg:items-center">
+              <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:col-span-7">
+                <figure class="min-w-0">
+                  <button
+                    type="button"
+                    data-zoom-src="assets/capturas/Cuaderno.png"
+                    data-zoom-alt="Vista del Cuaderno IA en FacuHelps con la pantalla de Transcripción de Alta Fidelidad, área para subir audios MP3, M4A, AAC u OGG y selector de tipo de audio"
+                    data-zoom-title="Cuaderno IA · Transcripción de audio"
+                    data-zoom-caption="Carga de archivos de audio (MP3, M4A, AAC, OGG) con selector de perfil para clases, entrevistas o podcasts."
+                    aria-label="Ampliar captura: Cuaderno IA, carga y configuración de audio"
+                    class="focus-ring group relative block w-full overflow-hidden rounded-xl border border-slate-200 bg-slate-950 text-left shadow-sm transition hover:border-teal-500"
+                  >
+                    <img
+                      src="assets/capturas/Cuaderno.png"
+                      alt="Vista del Cuaderno IA en FacuHelps con la pantalla de Transcripción de Alta Fidelidad, área para subir audios MP3, M4A, AAC u OGG y selector de tipo de audio"
+                      loading="lazy"
+                      decoding="async"
+                      class="block aspect-video w-full object-contain transition-transform duration-200 group-hover:scale-[1.01]"
+                    />
+                    <span class="pointer-events-none absolute right-2 bottom-2 inline-flex items-center gap-1 rounded-lg bg-slate-900/85 px-2 py-1 text-[11px] font-semibold text-white shadow ring-1 ring-white/15">
+                      <svg class="h-3.5 w-3.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0zM11 8v6M8 11h6" />
+                      </svg>
+                      Ampliar
+                    </span>
+                  </button>
+                  <figcaption class="mt-1.5 text-xs font-medium text-slate-600">Carga y configuración de audio</figcaption>
+                </figure>
+
+                <figure class="min-w-0">
+                  <button
+                    type="button"
+                    data-zoom-src="assets/capturas/Transcripci%C3%B3n.png"
+                    data-zoom-alt="Vista de una transcripción generada en FacuHelps con reproductor de audio, control de velocidad de 1x a 2x, buscador interno e identificación de oradores Docente y Estudiante 1"
+                    data-zoom-title="Cuaderno IA · Transcripción con oradores"
+                    data-zoom-caption="Lectura estructurada por orador con reproductor sincronizado, velocidad variable (1x a 2x) y buscador de frases."
+                    aria-label="Ampliar captura: Cuaderno IA, vista de transcripción con oradores"
+                    class="focus-ring group relative block w-full overflow-hidden rounded-xl border border-slate-200 bg-slate-950 text-left shadow-sm transition hover:border-teal-500"
+                  >
+                    <img
+                      src="assets/capturas/Transcripci%C3%B3n.png"
+                      alt="Vista de una transcripción generada en FacuHelps con reproductor de audio, control de velocidad de 1x a 2x, buscador interno e identificación de oradores Docente y Estudiante 1"
+                      loading="lazy"
+                      decoding="async"
+                      class="block aspect-video w-full object-contain transition-transform duration-200 group-hover:scale-[1.01]"
+                    />
+                    <span class="pointer-events-none absolute right-2 bottom-2 inline-flex items-center gap-1 rounded-lg bg-slate-900/85 px-2 py-1 text-[11px] font-semibold text-white shadow ring-1 ring-white/15">
+                      <svg class="h-3.5 w-3.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0zM11 8v6M8 11h6" />
+                      </svg>
+                      Ampliar
+                    </span>
+                  </button>
+                  <figcaption class="mt-1.5 text-xs font-medium text-slate-600">Transcripción con oradores y reproductor</figcaption>
+                </figure>
               </div>
 
               <div class="lg:col-span-5">
@@ -346,30 +432,30 @@
 
             <!-- Panel 2: Taller de PDFs -->
             <div id="panel-pdfs" role="tabpanel" aria-labelledby="tab-pdfs" data-gallery-panel="pdfs" class="hidden grid-cols-1 gap-6 lg:grid-cols-12 lg:items-center">
-              <!-- CAPTURA_REAL_PDFS: reemplazar este div esquemático por <img src="assets/capturas/taller-pdfs.webp" alt="Vista del Taller de PDFs en FacuHelps" class="w-full rounded-xl border border-slate-200 object-cover" /> -->
-              <div class="overflow-hidden rounded-xl border border-slate-200 bg-slate-50 lg:col-span-7">
-                <div class="flex items-center justify-between border-b border-slate-200 bg-slate-100 px-4 py-2">
-                  <div class="flex items-center gap-1.5" aria-hidden="true">
-                    <span class="h-2.5 w-2.5 rounded-full bg-slate-300"></span>
-                    <span class="h-2.5 w-2.5 rounded-full bg-slate-300"></span>
-                    <span class="h-2.5 w-2.5 rounded-full bg-slate-300"></span>
-                  </div>
-                  <span class="text-[11px] font-semibold text-slate-600">FacuHelps · Taller de PDFs</span>
-                </div>
-                <div class="p-4">
-                  <div class="flex items-center justify-between gap-2 rounded-lg border border-teal-200 bg-teal-50/70 px-3.5 py-2.5">
-                    <span class="text-xs font-bold text-teal-900">Suite documental integrada</span>
-                    <span class="shrink-0 whitespace-nowrap rounded-full bg-teal-700 px-2 py-0.5 text-[11px] font-semibold text-white">12 herramientas</span>
-                  </div>
-                  <div class="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-3">
-                    <div class="rounded-lg border border-slate-200 bg-white p-2.5 text-center text-[11px] font-medium text-slate-700">Unir y separar</div>
-                    <div class="rounded-lg border border-slate-200 bg-white p-2.5 text-center text-[11px] font-medium text-slate-700">Comprimir PDF</div>
-                    <div class="rounded-lg border border-slate-200 bg-white p-2.5 text-center text-[11px] font-medium text-slate-700">Ordenar páginas</div>
-                    <div class="rounded-lg border border-slate-200 bg-white p-2.5 text-center text-[11px] font-medium text-slate-700">Rotar y extraer</div>
-                    <div class="rounded-lg border border-slate-200 bg-white p-2.5 text-center text-[11px] font-medium text-slate-700">Convertir archivos</div>
-                    <div class="rounded-lg border border-slate-200 bg-white p-2.5 text-center text-[11px] font-medium text-slate-700">Utilidades rápidas</div>
-                  </div>
-                </div>
+              <div class="lg:col-span-7">
+                <button
+                  type="button"
+                  data-zoom-src="assets/capturas/taller%20pdf.png"
+                  data-zoom-alt="Vista del Taller de PDFs en FacuHelps con herramientas para unir, dividir o extraer páginas, rotar, convertir entre PDF y Word, fotos a PDF, comprimir y editar o firmar PDF"
+                  data-zoom-title="FacuHelps · Taller de PDFs"
+                  data-zoom-caption="Grilla de herramientas integradas para edición, compresión y conversión de apuntes en PDF."
+                  aria-label="Ampliar captura: Taller de PDFs en FacuHelps"
+                  class="focus-ring group relative block w-full overflow-hidden rounded-xl border border-slate-200 bg-slate-950 text-left shadow-sm transition hover:border-teal-500"
+                >
+                  <img
+                    src="assets/capturas/taller%20pdf.png"
+                    alt="Vista del Taller de PDFs en FacuHelps con herramientas para unir, dividir o extraer páginas, rotar, convertir entre PDF y Word, fotos a PDF, comprimir y editar o firmar PDF"
+                    loading="lazy"
+                    decoding="async"
+                    class="block aspect-video w-full object-contain transition-transform duration-200 group-hover:scale-[1.01]"
+                  />
+                  <span class="pointer-events-none absolute right-2.5 bottom-2.5 inline-flex items-center gap-1 rounded-lg bg-slate-900/85 px-2.5 py-1 text-[11px] font-semibold text-white shadow ring-1 ring-white/15">
+                    <svg class="h-3.5 w-3.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0zM11 8v6M8 11h6" />
+                    </svg>
+                    Ampliar
+                  </span>
+                </button>
               </div>
 
               <div class="lg:col-span-5">
@@ -395,42 +481,30 @@
 
             <!-- Panel 3: Taller de Excel -->
             <div id="panel-excel" role="tabpanel" aria-labelledby="tab-excel" data-gallery-panel="excel" class="hidden grid-cols-1 gap-6 lg:grid-cols-12 lg:items-center">
-              <!-- CAPTURA_REAL_EXCEL: reemplazar este div esquemático por <img src="assets/capturas/taller-excel.webp" alt="Vista del Taller de Excel en FacuHelps" class="w-full rounded-xl border border-slate-200 object-cover" /> -->
-              <div class="overflow-hidden rounded-xl border border-slate-200 bg-slate-50 lg:col-span-7">
-                <div class="flex items-center justify-between border-b border-slate-200 bg-slate-100 px-4 py-2">
-                  <div class="flex items-center gap-1.5" aria-hidden="true">
-                    <span class="h-2.5 w-2.5 rounded-full bg-slate-300"></span>
-                    <span class="h-2.5 w-2.5 rounded-full bg-slate-300"></span>
-                    <span class="h-2.5 w-2.5 rounded-full bg-slate-300"></span>
-                  </div>
-                  <span class="text-[11px] font-semibold text-slate-600">FacuHelps · Taller de Excel</span>
-                </div>
-                <div class="p-4">
-                  <div class="overflow-x-auto rounded-lg border border-slate-200 bg-white">
-                    <table class="w-full text-left text-xs">
-                      <thead class="bg-slate-100 text-[11px] font-semibold text-slate-600">
-                        <tr>
-                          <th class="px-3 py-2">Bloque</th>
-                          <th class="px-3 py-2">Enfoque práctico</th>
-                        </tr>
-                      </thead>
-                      <tbody class="divide-y divide-slate-100 text-slate-700">
-                        <tr>
-                          <td class="px-3 py-2 font-semibold text-teal-800">Orden y limpieza</td>
-                          <td class="px-3 py-2">Estructuras claras para tablas reales</td>
-                        </tr>
-                        <tr>
-                          <td class="px-3 py-2 font-semibold text-teal-800">Fórmulas clave</td>
-                          <td class="px-3 py-2">Resolución de cálculos y cruces habituales</td>
-                        </tr>
-                        <tr>
-                          <td class="px-3 py-2 font-semibold text-teal-800">Análisis operativo</td>
-                          <td class="px-3 py-2">Seguimiento simple para toma de decisiones</td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-                </div>
+              <div class="lg:col-span-7">
+                <button
+                  type="button"
+                  data-zoom-src="assets/capturas/Excel.png"
+                  data-zoom-alt="Vista del Taller de Excel en FacuHelps mostrando una tabla de gastos por categoría con montos y porcentajes junto a un gráfico de torta descargable en PNG"
+                  data-zoom-title="FacuHelps · Taller de Excel"
+                  data-zoom-caption="Tabla estructurada de gastos por categoría y gráfico circular interactivo listo para descargar en PNG."
+                  aria-label="Ampliar captura: Taller de Excel en FacuHelps"
+                  class="focus-ring group relative block w-full overflow-hidden rounded-xl border border-slate-200 bg-slate-950 text-left shadow-sm transition hover:border-teal-500"
+                >
+                  <img
+                    src="assets/capturas/Excel.png"
+                    alt="Vista del Taller de Excel en FacuHelps mostrando una tabla de gastos por categoría con montos y porcentajes junto a un gráfico de torta descargable en PNG"
+                    loading="lazy"
+                    decoding="async"
+                    class="block aspect-video w-full object-contain transition-transform duration-200 group-hover:scale-[1.01]"
+                  />
+                  <span class="pointer-events-none absolute right-2.5 bottom-2.5 inline-flex items-center gap-1 rounded-lg bg-slate-900/85 px-2.5 py-1 text-[11px] font-semibold text-white shadow ring-1 ring-white/15">
+                    <svg class="h-3.5 w-3.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0zM11 8v6M8 11h6" />
+                    </svg>
+                    Ampliar
+                  </span>
+                </button>
               </div>
 
               <div class="lg:col-span-5">
@@ -1087,6 +1161,58 @@
     </div>
   </div>
 
+  <!-- Modal: Visor de captura ampliada -->
+  <div
+    id="imageModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/75 p-3 backdrop-blur-sm sm:p-6"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="imageModalTitle"
+  >
+    <div class="modal-panel max-h-[90vh] w-full max-w-5xl overflow-y-auto rounded-2xl border border-slate-200 bg-white p-4 shadow-2xl sm:p-6">
+      <div class="flex items-start justify-between gap-3">
+        <div class="min-w-0">
+          <span class="inline-flex items-center rounded-full bg-teal-50 px-2.5 py-0.5 text-xs font-semibold text-teal-800 ring-1 ring-inset ring-teal-200">
+            Captura real
+          </span>
+          <h3 id="imageModalTitle" class="mt-1.5 text-base font-bold text-slate-900 sm:text-xl">
+            Vista ampliada
+          </h3>
+        </div>
+        <button
+          type="button"
+          data-close-modal="imageModal"
+          aria-label="Cerrar vista ampliada"
+          class="focus-ring inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-lg text-slate-500 transition-colors hover:bg-slate-100 hover:text-slate-900"
+        >
+          <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="mt-4 overflow-hidden rounded-xl border border-slate-200 bg-slate-950">
+        <img
+          id="imageModalImg"
+          src=""
+          alt=""
+          class="mx-auto block max-h-[68vh] w-full max-w-full object-contain"
+        />
+      </div>
+
+      <div class="mt-3 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+        <p id="imageModalCaption" class="text-xs leading-relaxed text-slate-600 sm:text-sm"></p>
+        <button
+          type="button"
+          data-close-modal="imageModal"
+          class="focus-ring inline-flex min-h-[44px] w-full shrink-0 items-center justify-center rounded-xl border border-slate-300 bg-white px-4 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-100 sm:w-auto"
+        >
+          Cerrar
+        </button>
+      </div>
+    </div>
+  </div>
+
   <!-- Toast notification -->
   <div
     id="toast"
@@ -1103,6 +1229,17 @@
   <script>
     (function () {
       const MODULE_DETAILS = {
+        inicio: {
+          badge: 'FacuHelps · Portada',
+          title: 'Inicio de FacuHelps',
+          description:
+            'Pantalla principal de la plataforma académica diseñada para la cursada de Comunicación (UBA), reuniendo accesos clave y una vista rápida de cada herramienta.',
+          items: [
+            'Navegación lateral hacia Cuaderno IA, Organizador de Materias, Taller de PDFs, Mi Carrera y Taller de Excel.',
+            'Accesos directos a SIU Guaraní y Campus Virtual.',
+            'Respaldo local, citas APA 7 y estado activo de la integración con IA.'
+          ]
+        },
         cuaderno: {
           badge: 'FacuHelps · 5 módulos con IA',
           title: 'Cuaderno IA',
@@ -1309,11 +1446,23 @@
         });
       });
 
+      // Image zoom modal
+      document.querySelectorAll('[data-zoom-src]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const img = document.getElementById('imageModalImg');
+          img.setAttribute('src', btn.dataset.zoomSrc || '');
+          img.setAttribute('alt', btn.dataset.zoomAlt || '');
+          document.getElementById('imageModalTitle').textContent = btn.dataset.zoomTitle || 'Vista ampliada';
+          document.getElementById('imageModalCaption').textContent = btn.dataset.zoomCaption || '';
+          openModal('imageModal');
+        });
+      });
+
       document.querySelectorAll('[data-close-modal]').forEach((btn) => {
         btn.addEventListener('click', () => closeModal(btn.dataset.closeModal));
       });
 
-      ['moduleModal', 'iaExampleModal', 'certModal'].forEach((id) => {
+      ['moduleModal', 'iaExampleModal', 'certModal', 'imageModal'].forEach((id) => {
         const modal = document.getElementById(id);
         modal.addEventListener('click', (event) => {
           if (event.target === modal) closeModal(id);
@@ -1322,7 +1471,7 @@
 
       document.addEventListener('keydown', (event) => {
         if (event.key === 'Escape') {
-          ['moduleModal', 'iaExampleModal', 'certModal'].forEach(closeModal);
+          ['moduleModal', 'iaExampleModal', 'certModal', 'imageModal'].forEach(closeModal);
           setMobileMenu(false);
           return;
         }
