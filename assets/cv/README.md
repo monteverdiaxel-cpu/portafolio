@@ -1,8 +1,7 @@
 # Carpeta de CV
 
-Colocá en esta carpeta los dos archivos PDF del CV con los nombres exactos que enlaza `index.html`:
+Archivo PDF enlazado actualmente desde `index.html`:
 
-- `CV_Axel_Jair_Monteverdi_con_IA.pdf`
-- `CV_Axel_Jair_Monteverdi_sin_IA.pdf`
+- `Axel Jair Monteverdi.pdf` (enlazado como `assets/cv/Axel%20Jair%20Monteverdi.pdf`)
 
-Una vez subidos al repositorio, los botones del modal **"Ver opciones de CV"** los abrirán directamente en una nueva pestaña.
+Los botones **Ver CV (PDF)** (hero) y **Ver CV completo** (`#trayectoria`) lo abren directamente en una nueva pestaña.

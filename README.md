@@ -9,20 +9,20 @@ Sitio estático, mobile-first y listo para publicar en **GitHub Pages** usando H
 ├── index.html                  # Sitio completo (HTML + Tailwind CDN + JS)
 ├── README.md                   # Esta guía
 └── assets/
-    ├── cv/                     # CV_Axel_Jair_Monteverdi_con_IA.pdf y CV_Axel_Jair_Monteverdi_sin_IA.pdf
-    ├── certificados/           # certificate-ai-for-work.pdf y futuros certificados
+    ├── cv/                     # Axel Jair Monteverdi.pdf
+    ├── certificados/           # certificado introducción IA.pdf y futuros certificados
     └── capturas/               # Capturas curadas de FacuHelps
 ```
 
 ## Cómo agregar nuevos certificados
 
-1. Guardá el PDF en `assets/certificados/` usando un nombre simple en minúsculas y con guiones (por ejemplo: `certificate-sql-fundamentos.pdf`).
-2. Abrí `index.html` y buscá el comentario `<!-- BLOQUE_CERTIFICADOS_IA -->` (dentro de la sección de formación y credenciales).
-3. Duplicá el bloque `<article>` del certificado de DataCamp justo antes del recuadro punteado ("Espacio listo para próximos certificados").
+1. Guardá el PDF en `assets/certificados/`.
+2. Abrí `index.html` y buscá el comentario `<!-- BLOQUE_CERTIFICADOS_IA -->` dentro de la sección `#trayectoria`.
+3. Duplicá el bloque `<article>` del certificado de DataCamp justo debajo (antes del comentario de cierre).
 4. Actualizá los datos visibles:
    - Nombre de la institución / plataforma y título del curso.
    - ID de constancia o credencial, fecha y duración.
-   - Atributos `data-cert-*` del botón **"Ver constancia"** (incluyendo `data-cert-file="assets/certificados/tu-archivo.pdf"`).
+   - Atributos `data-cert-*` del botón **"Ver constancia"** (incluyendo `data-cert-file="assets/certificados/tu-archivo.pdf"`, codificando espacios o tildes si corresponde).
 5. Subí los cambios a GitHub (`commit` + `push`). El modal reutiliza automáticamente los datos del botón, así que no necesitás tocar el JavaScript.
 
 ## Publicar en GitHub Pages
