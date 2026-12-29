@@ -8,8 +8,6 @@ Capturas reales de **FacuHelps** integradas en `index.html`:
 - `taller pdf.png` — Módulo Taller de PDFs. URL-encoded: `taller%20pdf.png`.
 - `Excel.png` — Módulo Taller de Excel (tabla y gráfico circular).
 
-> `Mi Carrera Plan 504` mantiene su vista esquemática en HTML hasta contar con una captura específica.
-
 Antes de subir nuevas imágenes:
 - Verificá que no aparezcan datos personales ni privados.
 - Verificá que no se muestren enlaces editables, tokens ni API keys.

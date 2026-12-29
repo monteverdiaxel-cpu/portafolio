@@ -236,7 +236,7 @@
           </a>
         </div>
 
-        <!-- Galería interactiva con 5 pestañas -->
+        <!-- Galería interactiva con 4 pestañas -->
         <div class="mt-8 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm sm:p-6">
           <div role="tablist" aria-label="Vistas de FacuHelps" class="flex flex-wrap gap-2">
             <button
@@ -286,18 +286,6 @@
               class="gallery-tab focus-ring inline-flex min-h-[44px] items-center justify-center rounded-xl border px-3.5 text-xs font-semibold transition-colors sm:px-4 sm:text-sm"
             >
               Taller de Excel
-            </button>
-            <button
-              id="tab-carrera"
-              type="button"
-              role="tab"
-              aria-selected="false"
-              tabindex="-1"
-              aria-controls="panel-carrera"
-              data-tab-target="carrera"
-              class="gallery-tab focus-ring inline-flex min-h-[44px] items-center justify-center rounded-xl border px-3.5 text-xs font-semibold transition-colors sm:px-4 sm:text-sm"
-            >
-              Mi Carrera Plan 504
             </button>
           </div>
 
@@ -517,61 +505,6 @@
                   <button
                     type="button"
                     data-expand-view="excel"
-                    class="focus-ring inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl border border-teal-700 bg-white px-4 text-sm font-semibold text-teal-700 transition-colors hover:bg-teal-700 hover:text-white sm:w-auto"
-                  >
-                    <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4" />
-                    </svg>
-                    Ampliar vista
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            <!-- Panel 4: Mi Carrera Plan 504 -->
-            <div id="panel-carrera" role="tabpanel" aria-labelledby="tab-carrera" data-gallery-panel="carrera" class="hidden grid-cols-1 gap-6 lg:grid-cols-12 lg:items-center">
-              <!-- CAPTURA_REAL_CARRERA: reemplazar este div esquemático por <img src="assets/capturas/plan-504.webp" alt="Vista de Mi Carrera Plan 504 en FacuHelps" class="w-full rounded-xl border border-slate-200 object-cover" /> -->
-              <div class="overflow-hidden rounded-xl border border-slate-200 bg-slate-50 lg:col-span-7">
-                <div class="flex items-center justify-between border-b border-slate-200 bg-slate-100 px-4 py-2">
-                  <div class="flex items-center gap-1.5" aria-hidden="true">
-                    <span class="h-2.5 w-2.5 rounded-full bg-slate-300"></span>
-                    <span class="h-2.5 w-2.5 rounded-full bg-slate-300"></span>
-                    <span class="h-2.5 w-2.5 rounded-full bg-slate-300"></span>
-                  </div>
-                  <span class="text-[11px] font-semibold text-slate-600">FacuHelps · Mi Carrera Plan 504</span>
-                </div>
-                <div class="space-y-3 p-4">
-                  <div class="flex items-center justify-between gap-2 rounded-lg border border-teal-200 bg-teal-50/70 px-3.5 py-2.5">
-                    <span class="text-xs font-bold text-teal-900">Licenciatura en Ciencias de la Comunicación (UBA, FSOC)</span>
-                    <span class="shrink-0 whitespace-nowrap rounded-full bg-teal-700 px-2 py-0.5 text-[11px] font-semibold text-white">34 materias</span>
-                  </div>
-                  <div class="grid grid-cols-1 gap-2 sm:grid-cols-3">
-                    <div class="rounded-lg border border-slate-200 bg-white p-3 text-center">
-                      <p class="text-xs font-semibold text-slate-800">Mapa curricular</p>
-                      <p class="mt-0.5 text-xs text-slate-600">Plan 504 completo</p>
-                    </div>
-                    <div class="rounded-lg border border-slate-200 bg-white p-3 text-center">
-                      <p class="text-xs font-semibold text-slate-800">Estado</p>
-                      <p class="mt-0.5 text-xs text-slate-600">Seguimiento por materia</p>
-                    </div>
-                    <div class="rounded-lg border border-slate-200 bg-white p-3 text-center">
-                      <p class="text-xs font-semibold text-slate-800">Planificación</p>
-                      <p class="mt-0.5 text-xs text-slate-600">Cursadas ordenadas</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="lg:col-span-5">
-                <span class="text-xs font-semibold uppercase tracking-wider text-teal-700">Seguimiento curricular</span>
-                <h3 class="mt-1.5 text-xl font-bold text-slate-900">Mi Carrera Plan 504</h3>
-                <p class="mt-2 text-sm leading-relaxed text-slate-600">
-                  Visualización ordenada de las 34 materias del Plan 504 de la Licenciatura en Ciencias de la Comunicación (UBA, FSOC) para planificar cada cursada.
-                </p>
-                <div class="mt-5">
-                  <button
-                    type="button"
-                    data-expand-view="carrera"
                     class="focus-ring inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl border border-teal-700 bg-white px-4 text-sm font-semibold text-teal-700 transition-colors hover:bg-teal-700 hover:text-white sm:w-auto"
                   >
                     <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -1273,17 +1206,6 @@
             'Estructuras claras para tablas reales de trabajo.',
             'Práctica orientada a cálculos y cruces de uso frecuente.',
             'Criterio de orden para facilitar lectura y control.'
-          ]
-        },
-        carrera: {
-          badge: 'FacuHelps · UBA FSOC',
-          title: 'Mi Carrera Plan 504',
-          description:
-            'Organizador curricular pensado para visualizar y seguir las 34 materias del Plan 504 de la Licenciatura en Ciencias de la Comunicación (UBA, FSOC).',
-          items: [
-            'Vista completa de las 34 materias del plan.',
-            'Seguimiento claro del estado de avance.',
-            'Ayuda a planificar cursadas con orden.'
           ]
         }
       };
